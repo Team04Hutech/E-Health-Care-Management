@@ -1,0 +1,9 @@
+<html>
+<head></head>
+<body>
+<%
+session.invalidate();
+response.sendRedirect("./authenticate.jsp");
+%>
+</body>
+</html>
